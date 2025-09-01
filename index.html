@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boas-vindas | Demo</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">Boas-vindas ✉️</div>
+    <div class="status" id="statusChip">verificando…</div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Envie um e-mail para doação</h1>
+      <p class="muted">Preencha os campos abaixo e enviaremos um e-mail com os dados da doação.</p>
+      <form id="welcomeForm" novalidate>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" placeholder="Seu nome" minlength="2" required />
+          <small class="error" data-for="nome"></small>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="voce@exemplo.com" required />
+          <small class="error" data-for="email"></small>
+        </div>
+        <button id="sendBtn" type="submit">Enviar boas-vindas</button>
+      </form>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Feito por amor 💖</span>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
